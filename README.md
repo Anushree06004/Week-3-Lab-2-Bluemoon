@@ -99,13 +99,13 @@ Used the available Alpine image and Docker privileges to access the host's root 
 ## Fl4g{r00t-H4ckTh3P14n3t0nc34g41n}
 
 ## Flags Captured
-● User 1: Fl4g{u5er1r34ch3d5ucc355fully}
-● User 2: Fl4g{Y0ur34ch3du53r25uc355ful1y}
-● Root: Fl4g{r00t-H4ckTh3P14n3t0nc34g41n}
+- User 1: Fl4g{u5er1r34ch3d5ucc355fully}
+- User 2: Fl4g{Y0ur34ch3du53r25uc355ful1y}
+- Root: Fl4g{r00t-H4ckTh3P14n3t0nc34g41n}
 
 Key Takeaways / Lessons
-● Exposure of Information via Web Content: The directory search revealed a concealed directory and QR code with FTP details. Never expose sensitive information to any web-based assets.
-● Weak password practices: A candidate password list successfully identified an SSH password. Weak/predictable passwords are still exploitable with basic wordlist attacks.
-● Unsafe privileged scripts: A sudo-allowed script accepted user input and enabled unintended execution as another account. Scripts that take user input and execute it as a shell command are a serious vulnerability.
-● Membership in the docker group is equivalent to root access on the host.
+-  Exposure of Information via Web Content: The directory search revealed a concealed directory and QR code with FTP details. Never expose sensitive information to any web-based assets.
+- Weak password practices: A candidate password list successfully identified an SSH password. Weak/predictable passwords are still exploitable with basic wordlist attacks.
+- Unsafe privileged scripts: A sudo-allowed script accepted user input and enabled unintended execution as another account. Scripts that take user input and execute it as a shell command are a serious vulnerability.
+- Membership in the docker group is equivalent to root access on the host.
 
