@@ -4,8 +4,11 @@ The aim was to find the target, enumerate the services, gather information from 
 gain a user shell, and perform privilege escalation to gain more privileged accounts.
 
 Machine: Bluemoon: 2021
+
 Platform: Vulnhub
+
 Attacker OS: Kali Linux
+
 Goal: Capture user1.txt, user2.txt, and root.txt
 
 ## 1. Reconnaissance
